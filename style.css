@@ -1,0 +1,72 @@
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    display: grid;
+    place-content: center;
+    background:linear-gradient(210deg,#fefefe,#e3f6ff);
+}
+.container{
+    width: 400px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px rgba(20, 20, 20, 0.2);
+    display:flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+    gap: 1.2em;
+    overflow: hidden;
+}
+.container .screen{
+    width: 100%;
+    height: 100px;
+    background: #222831;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    padding-right: 1em;
+    font-size: 2em;
+    color: #00eaff; 
+    font-weight: 600;
+}
+.container .button-container{
+    width:  100%;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    margin-bottom: 1em;
+    padding:1em;
+    gap: 1em;  
+}
+.container .button-container button{
+    padding: 10px;
+    font-weight: 510;
+    outline:none;
+    border-radius: 5px;
+    cursor:pointer;
+    background: #0580a9;
+    color: white;
+    border: 2px solid #e959f9;
+    font-size: 1.05em;
+    transition: all ease-in 0.2s;
+}
+.container .button-container button:active{
+    scale: 0.9
+}
+.container .button-container .operator{
+    background: #704cf0;
+    border: 2px solid #853be0;
+}
+.container .button-container .clear{
+    background: #f16a8a;
+    border: 2px solid #6a00ff;
+}
+.container .button-container .equal{
+    background: #dfbe72;
+    border: 2px solid #e7b84a;
+}
